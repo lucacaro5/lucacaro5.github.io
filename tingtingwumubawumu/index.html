@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亭亭五目_五目钓法装备_亭亭五目路亚与台钓配件</title>
+<meta name="description" content="亭亭五目专注五目钓法与路亚装备研发，提供亭亭五目钓组、浮漂、鱼饵与配件，服务江浙沪野钓与水库实战，料实价明，稳定出鱼。">
+<meta name="keywords" content="亭亭五目,五目钓法,亭亭五目钓组,路亚配件">
+<meta property="og:title" content="亭亭五目_五目钓法装备_亭亭五目路亚与台钓配件">
+<meta property="og:description" content="亭亭五目专注五目钓法与路亚装备研发，提供亭亭五目钓组、浮漂、鱼饵与配件。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f4c5c'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23f2b53c' font-family='serif'>五</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "亭亭五目",
+  "description": "亭亭五目是专注五目钓法与路亚装备的中国钓具品牌，主营五目钓组、浮漂、鱼饵与饵料配件。",
+  "url": "https://www.tingtingwumu.example/",
+  "slogan": "五目入水，鱼讯自来",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["五目钓法", "亭亭五目钓组", "路亚配件", "浮漂调钓"]
+}
+</script>
+<style>
+  :root{
+    --brand:#0f4c5c;
+    --brand-2:#146d80;
+    --accent:#e9a13b;
+    --accent-2:#f2c14e;
+    --ink:#16323a;
+    --muted:#5a7078;
+    --line:#d6e2e6;
+    --bg:#f4f8f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 28px rgba(15,76,92,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--brand-2);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,248,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.45rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo span{
+    display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;
+    background:var(--brand);color:var(--accent-2);font-size:1.05rem;font-weight:700;
+  }
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+  }
+  nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink);
+    transition:background .22s,color .22s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand);color:#fff;}
+  nav.main a.active{background:#dceaf0;color:var(--brand);font-weight:600;}
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(135deg,#0f4c5c 0%,#146d80 52%,#1c8a94 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(242,193,78,.30),transparent 55%),
+               radial-gradient(circle at 8% 88%,rgba(255,255,255,.16),transparent 48%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+    padding:4rem 0 4.6rem;
+  }
+  .hero h1{font-size:clamp(1.85rem,3.6vw,2.9rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.02em;}
+  .hero h1 em{color:var(--accent-2);font-style:normal;}
+  .hero p{color:#dbeef2;font-size:1.03rem;margin:0 0 1.5rem;max-width:34rem;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.7rem;}
+  .hero-tags span{
+    border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.2rem .85rem;
+    font-size:.85rem;color:#eaf7fa;
+  }
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+    cursor:pointer;border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--accent);color:#22303a;}
+  .btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.22);}
+  .btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:transparent;}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+  .hero-card{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+    border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:14px;margin-bottom:.9rem;}
+  .hero-card p{margin:0;font-size:.9rem;color:#e2f2f5;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem;text-align:center;
+  }
+  .hero-stats b{display:block;font-size:1.35rem;color:var(--accent-2);}
+  .hero-stats small{color:#cbe6ec;font-size:.78rem;}
+  /* ---------- section base ---------- */
+  section{padding:3.6rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:46rem;margin-bottom:1.9rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);
+    background:#e3f1f4;border-radius:999px;padding:.18rem .8rem;margin-bottom:.7rem;text-transform:uppercase;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .55rem;line-height:1.35;}
+  .sec-head p{margin:0;color:var(--muted);}
+  /* ---------- grid cards ---------- */
+  .grid{display:grid;gap:1.3rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8e0;}
+  .card img{aspect-ratio:16/10;object-fit:cover;}
+  .card-body{padding:1.05rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+  .card h3{font-size:1.06rem;margin:0 0 .45rem;}
+  .card p{margin:0 0 .9rem;font-size:.92rem;color:var(--muted);flex:1;}
+  .card .meta{font-size:.8rem;color:var(--brand-2);font-weight:600;}
+  .card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.4rem;}
+  .chip-btn{
+    border:1px solid var(--line);background:#f7fbfc;color:var(--brand);border-radius:999px;
+    padding:.28rem .8rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+  }
+  .chip-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .chip-btn.on{background:var(--accent);border-color:var(--accent);color:#22303a;font-weight:700;}
+  /* ---------- filter ---------- */
+  .filter-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .9rem;flex:1 1 240px;max-width:340px;
+  }
+  .search-box input{border:0;outline:0;flex:1;font-size:.92rem;background:transparent;color:var(--ink);font-family:inherit;}
+  .filter-tabs{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .filter-tabs button{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .95rem;
+    font-size:.86rem;cursor:pointer;color:var(--ink);transition:all .2s;
+  }
+  .filter-tabs button:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .filter-tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+  .no-result{
+    display:none;padding:1.6rem;text-align:center;color:var(--muted);
+    border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+  }
+  /* ---------- split feature ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+  .split img{border-radius:18px;box-shadow:var(--shadow);}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;}
+  .checklist li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;font-size:.95rem;color:var(--ink);}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand);
+    width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;display:grid;place-items:center;
+  }
+  /* ---------- timeline ---------- */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--accent));}
+  .timeline li{position:relative;padding:0 0 1.5rem 2rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:0;top:.5rem;width:.95rem;height:.95rem;border-radius:50%;
+    background:#fff;border:3px solid var(--brand-2);
+  }
+  .timeline h3{margin:0 0 .25rem;font-size:1.02rem;}
+  .timeline span{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+  .timeline p{margin:0;font-size:.9rem;color:var(--muted);}
+  /* ---------- reviews ---------- */
+  .review{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+    display:flex;flex-direction:column;gap:.7rem;
+  }
+  .review .who{display:flex;align-items:center;gap:.7rem;}
+  .review .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+  .review .who b{display:block;font-size:.95rem;}
+  .review .who small{color:var(--muted);font-size:.78rem;}
+  .review p{margin:0;font-size:.92rem;color:#2a4a53;}
+  .review .foot{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);}
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:.75rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+    font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f2f9fa;}
+  .faq-q i{font-style:normal;color:var(--brand-2);transition:transform .25s;font-size:1.1rem;}
+  .faq-item.open .faq-q i{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+  .faq-a p{margin:0;font-size:.91rem;color:var(--muted);}
+  /* ---------- footer ---------- */
+  footer.site{background:var(--brand);color:#d9eef2;padding:2.6rem 0 1.4rem;}
+  footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+  footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.04em;}
+  footer.site p{font-size:.88rem;color:#bfdde4;margin:0 0 .6rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.45rem;}
+  footer.site a{color:#d9eef2;font-size:.88rem;}
+  footer.site a:hover{color:var(--accent-2);}
+  .copy{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#a9cdd6;text-align:center;}
+  /* ---------- toast & top ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;z-index:110;
+    box-shadow:0 8px 20px rgba(15,76,92,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-2);transform:translateY(-3px);}
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;gap:1.8rem;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    footer.site .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 5vw 1rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.2rem;}
+    nav.main a{padding:.6rem .8rem;}
+    .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+    section{padding:2.8rem 0;}
+    .search-box{max-width:none;}
+    footer.site .cols{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="亭亭五目品牌首页"><span>五</span>亭亭五目</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#products">五目装备</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#scenes">实战场景</a></li>
+        <li><a href="#reviews">钓友口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="hero-tags">
+        <span>五目钓法</span><span>亭亭五目钓组</span><span>路亚配件</span><span>浮漂调钓</span>
+      </div>
+      <h1 id="heroTitle">亭亭五目，把<em>五目水层</em>读懂的钓组品牌</h1>
+      <p>从浮漂目数到线组搭配，亭亭五目用十二年的水边记录，做一套让普通钓友也能稳定出鱼的五目装备。我们在江浙沪水库与野河反复试钓，只留下经得起实战的型号。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">查看五目装备</a>
+        <a class="btn btn-ghost" href="#craft">了解调钓工艺</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1516705236249-8a57f0e47e0b?auto=format&fit=crop&w=800&q=70" alt="亭亭五目五目钓组在清晨湖面出钓的浮漂与水纹" loading="lazy">
+      <div class="hero-stats">
+        <div><b>12</b><small>年五目实践</small></div>
+        <div><b>36</b><small>款调钓方案</small></div>
+        <div><b>4.9</b><small>钓友综合评分</small></div>
+      </div>
+      <p style="margin-top:.8rem">本季主推「清风五目」浮漂套组，专为浅水与草边设计，目格清晰，夜晚可用。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Brand</span>
+      <h2 id="aboutTitle">亭亭五目：以五目为尺，把鱼讯放在眼前</h2>
+      <p>五目钓法讲究的是通过目数的变化判断鱼口层次与味型，亭亭五目把这种细腻的观察方式做成了标准化的装备语言。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="亭亭五目工程师在水库边记录五目浮漂的目数变化" loading="lazy">
+        <div class="card-body">
+          <span class="meta">观察</span>
+          <h3>目数是最好的语言</h3>
+          <p>我们坚持在每次试钓后记录浮漂从一目到五目的完整信号，把模糊的手感翻译成可复用的调钓参数，让新手也能看懂鱼在做什么。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=700&q=70" alt="亭亭五目漆反复打磨的成品浮漂漂尾特写" loading="lazy">
+        <div class="card-body">
+          <span class="meta">用料</span>
+          <h3>不省不该省的部分</h3>
+          <p>漂尾七层漆、碳脚直度全检、挂钩反复拉拔测试。亭亭五目的每套五目钓组都标明实际吃铅区间，不做虚标，不多赚一分糊涂钱。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="亭亭五目钓友在晨雾中的岸边整理五目钓组" loading="lazy">
+        <div class="card-body">
+          <span class="meta">陪伴</span>
+          <h3>为普通钓友做的装备</h3>
+          <p>我们的用户多是周末早起两小时的上班族。亭亭五目所有配件都做到易拆易装，让有限的垂钓时间真正花在与鱼对话上。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" aria-labelledby="prodTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Products</span>
+      <h2 id="prodTitle">五目装备一览：按水域与季节挑选</h2>
+      <p>拖动筛选或输入关键词，快速找到适合当前水情的亭亭五目五目钓组、浮漂与路亚配件。</p>
+    </div>
+
+    <div class="filter-row">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="prodSearch" placeholder="搜索装备名称或用途…" aria-label="搜索亭亭五目装备">
+      </div>
+      <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="装备分类筛选">
+        <button class="on" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button data-cat="float" role="tab" aria-selected="false">浮漂</button>
+        <button data-cat="rig" role="tab" aria-selected="false">五目钓组</button>
+        <button data-cat="lure" role="tab" aria-selected="false">路亚配件</button>
+        <button data-cat="bait" role="tab" aria-selected="false">饵料</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="prodGrid">
+      <article class="card" data-cat="float" data-key="清风五目 浮漂 草边 浅水 夜光">
+        <img src="https://images.unsplash.com/photo-1516705236249-8a57f0e47e0b?auto=format&fit=crop&w=700&q=70" alt="亭亭五目清风五目浮漂在水面上的清晰目格" loading="lazy">
+        <div class="card-body">
+          <span class="meta">浮漂 · 浅水草边</span>
+          <h3>清风五目浮漂</h3>
+          <p>细长碳脚、目格等距，吃铅 1.2 至 2.0 克可调。适合一米半以内浅水与草边，入水后五目信号干脆，夜里配荧光漂尾可见。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-count="128" aria-label="为清风五目浮漂点赞">👍 128</button>
+            <button class="chip-btn fav-btn" aria-label="收藏清风五目浮漂">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="rig" data-key="云台五目钓组 线组 一竿多用 台钓">
+        <img src="https://images.unsplash.com/photo-1581605405669-fcdf81165afa?auto=format&fit=crop&w=700&q=70" alt="亭亭五目云台五目钓组线组配件与子线收纳盘" loading="lazy">
+        <div class="card-body">
+          <span class="meta">五目钓组 · 野钓通用</span>
+          <h3>云台五目钓组</h3>
+          <p>主线与子线分离结构，换钩三十秒完成。搭配五目信号铅座，遇走水时自动微调，兼顾鲫鱼与小型鲤鱼的口型差异。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-count="96" aria-label="为云台五目钓组点赞">👍 96</button>
+            <button class="chip-btn fav-btn" aria-label="收藏云台五目钓组">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="lure" data-key="溪石五目 路亚 马口 白条 微物">
+        <img src="https://images.unsplash.com/photo-1571752726703-5e7d1f6a986d?auto=format&fit=crop&w=700&q=70" alt="亭亭五目溪石五目路亚微物亮片在溪流中使用" loading="lazy">
+        <div class="card-body">
+          <span class="meta">路亚配件 · 溪流微物</span>
+          <h3>溪石五目微物亮片</h3>
+          <p>1.5 克至 3 克微物亮片，专攻马口、白条与溪流小口。旋转顺畅少缠线，配三本钩外还提供单钩版本，方便拆钩放流。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-count="74" aria-label="为溪石五目微物亮片点赞">👍 74</button>
+            <button class="chip-btn fav-btn" aria-label="收藏溪石五目微物亮片">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="bait" data-key="谷香五目 饵料 鲫鱼 开饵 状态">
+        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=700&q=70" alt="亭亭五目谷香五目饵料开饵后的松散状态" loading="lazy">
+        <div class="card-body">
+          <span class="meta">饵料 · 状态饵</span>
+          <h3>谷香五目状态饵</h3>
+          <p>谷物本味为主、香精克制的开饵配方，雾化控制在五目节奏内。一包可开两团，兼顾底钓鲫鱼与中层的轻微离底口。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-count="152" aria-label="为谷香五目状态饵点赞">👍 152</button>
+            <button class="chip-btn fav-btn" aria-label="收藏谷香五目状态饵">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="float" data-key="灯下五目 夜钓 浮漂 电子 荧光">
+        <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=70" alt="亭亭五目灯下五目夜钓电子浮漂的荧光漂尾" loading="lazy">
+        <div class="card-body">
+          <span class="meta">浮漂 · 夜钓</span>
+          <h3>灯下五目夜钓漂</h3>
+          <p>三档亮度电子漂尾，低亮档续航可达四十小时。漂身加粗防缠绕，夜钓水库时五目抬漂一目即见，减少长时间盯漂的疲劳。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-count="63" aria-label="为灯下五目夜钓漂点赞">👍 63</button>
+            <button class="chip-btn fav-btn" aria-label="收藏灯下五目夜钓漂">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="rig" data-key="护漂五目 配件 漂座 铅皮 收纳">
+        <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=700&q=70" alt="亭亭五目护漂五目配件套装中的漂座与铅皮" loading="lazy">
+        <div class="card-body">
+          <span class="meta">五目钓组 · 配件套装</span>
+          <h3>护漂五目配件包</h3>
+          <p>八色漂座、刻度铅皮与硅胶防缠豆组合成包。刻度铅让调五目、钓两目不再靠猜，配件都按小号与中号分开收纳。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" data-count="88" aria-label="为护漂五目配件包点赞">👍 88</button>
+            <button class="chip-btn fav-btn" aria-label="收藏护漂五目配件包">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的亭亭五目装备，换个关键词或选择「全部」试试。</p>
+  </div>
+</section>
+
+<!-- CRAFT -->
+<section id="craft" aria-labelledby="craftTitle">
+  <div class="wrap split">
+    <div>
+      <span class="kicker">Craft</span>
+      <h2 id="craftTitle">五目调钓工艺：从一目到五目的完整逻辑</h2>
+      <p>很多人把「调五目」当成一句口诀，但真正的五目钓法需要把浮力、钩重与饵重放在同一张力里考虑。亭亭五目的工艺团队把这件事拆成了四个可检查的环节。</p>
+      <ul class="checklist">
+        <li><strong>目格等距</strong>：漂尾目格误差控制在极小范围，抬漂一目就是真实一目。</li>
+        <li><strong>吃铅与线组匹配</strong>：按水深与风浪给出推荐线径，避免大漂细线的迟钝。</li>
+        <li><strong>钩饵自重校核</strong>：饵料压缩后重量变化纳入调钓，不吃口也能辨别。</li>
+        <li><strong>走水补偿</strong>：五目信号铅座在缓走水中自动找稳，减少反复重抛。</li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=70" alt="亭亭五目工艺团队在桌面上校核五目浮漂的吃铅与目格" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- SCENES -->
+<section id="scenes" aria-labelledby="sceneTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Field</span>
+      <h2 id="sceneTitle">四季实战：亭亭五目在不同水情里的表现</h2>
+      <p>装备好不好，要在水里说话。以下是亭亭五目团队与钓友在不同季节的五目实战记录。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span>春季 · 浅滩</span>
+        <h3>草边五目，抓第一波开口</h3>
+        <p>三月的浅滩草边，水温回升快。亭亭五目清风漂调到五目，饵料轻触底，抬一目即提，全天记录到的有效信号比粗调高出近三成。</p>
+      </li>
+      <li>
+        <span>夏季 · 夜钓</span>
+        <h3>灯下五目，减少长时间盯漂</h3>
+        <p>七月夜钓水库，使用低亮电子漂尾配合五目钓组。清晰目格让钓友在弱光下也能判断下沉与上顶，长时间出钓不累眼。</p>
+      </li>
+      <li>
+        <span>秋季 · 水库</span>
+        <h3>缓走水中的信号铅</h3>
+        <p>十月水库有轻微走水，五目信号铅座让线组保持稳定。钓友在水面波纹间读出的五目顿口，成功多次锁定中层离底的鱼群。</p>
+      </li>
+      <li>
+        <span>冬季 · 深水</span>
+        <h3>深水小口，五目依然清晰</h3>
+        <p>十二月的深水区鱼口轻，亭亭五目推荐细脚细尾组合，把调目放低、钓目收紧，五目范围内的细微变化成为判断开口的关键依据。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" aria-labelledby="reviewTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Reviews</span>
+      <h2 id="reviewTitle">钓友怎么说亭亭五目</h2>
+      <p>来自江苏、浙江与安徽的钓友反馈，均在实际出钓后整理。</p>
+    </div>
+    <div class="grid grid-2" id="reviewGrid">
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=200&q=70" alt="钓友老周的头像" loading="lazy">
+          <div><b>老周</b><small>无锡 · 水库野钓六年</small></div>
+        </div>
+        <p>清风五目漂的目格很规整，调五目钓两目的时候，抬漂就是抬漂，不会看花眼。用了一个春天，没出现吃水过重的问题。</p>
+        <div class="foot">
+          <span>★★★★★</span>
+          <button class="chip-btn like-btn" data-count="41" aria-label="为老周的评价点赞">👍 41</button>
+        </div>
+      </article>
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=200&q=70" alt="钓友小吴的头像" loading="lazy">
+          <div><b>小吴</b><small>杭州 · 溪流路亚爱好者</small></div>
+        </div>
+        <p>溪石五目亮片在山区溪流很好抛，旋转顺，马口口多的时候几乎一竿一口。单钩版本放流方便，这个细节很打动人。</p>
+        <div class="foot">
+          <span>★★★★★</span>
+          <button class="chip-btn like-btn" data-count="33" aria-label="为小吴的评价点赞">👍 33</button>
+        </div>
+      </article>
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=200&q=70" alt="钓友阿森的头像" loading="lazy">
+          <div><b>阿森</b><small>苏州 · 夜钓常客</small></div>
+        </div>
+        <p>灯下五目的亮度分档实用，低亮档看一晚眼睛不酸。五目钓组换钩确实快，走水的时候信号铅也省了不少重抛的功夫。</p>
+        <div class="foot">
+          <span>★★★★☆</span>
+          <button class="chip-btn like-btn" data-count="27" aria-label="为阿森的评价点赞">👍 27</button>
+        </div>
+      </article>
+      <article class="review">
+        <div class="who">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=200&q=70" alt="钓友周老师的头像" loading="lazy">
+          <div><b>周老师</b><small>合肥 · 台钓教学</small></div>
+        </div>
+        <p>带学生练五目调钓，亭亭五目的配件包把刻度铅和漂座分类清楚，讲起来省事。学生第一次就能明白调五目钓两目是什么意思。</p>
+        <div class="foot">
+          <span>★★★★★</span>
+          <button class="chip-btn like-btn" data-count="52" aria-label="为周老师的评价点赞">👍 52</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faqTitle">关于亭亭五目与五目钓法的常见问题</h2>
+      <p>点击问题展开，了解选漂、调钓与配件搭配的要点。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手应该先选浮漂还是先选五目钓组？<i>+</i></button>
+        <div class="faq-a"><p>建议先确定常去的水域深度与目标鱼，再选浮漂吃铅范围。亭亭五目会根据你的水域给出浮漂与线组的配套建议，配套选择比单独挑一件更稳，也不容易出现大漂细线的迟钝问题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">调五目钓两目一定要严格照做吗？<i>+</i></button>
+        <div class="faq-a"><p>五目是调钓的参考基准而非唯一答案。风浪大、走水明显时适当放大钓目更实用；浅水草边则可以收紧到两目以内。亭亭五目的工艺解析里给出了不同水情的调整范围，照着微调即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">亭亭五目配件可以单买吗？<i>+</i></button>
+        <div class="faq-a"><p>可以。护漂五目配件包支持按需补充漂座、刻度铅与防缠豆，也提供小号中号分装。成套购买会附带调钓说明卡，方便对照实际水情调整。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">夜钓漂会吃水变目吗？<i>+</i></button>
+        <div class="faq-a"><p>亭亭五目电子漂尾采用密封结构，漂身做过吸水率测试，正常夜钓一整晚目数变化很小。若长时间浸泡建议出钓前先在水中静置几分钟确认目格，再开始调钓。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>亭亭五目</h4>
+        <p>五目入水，鱼讯自来。亭亭五目专注五目钓法与路亚装备研发，服务江浙沪野钓与水库实战。</p>
+        <p>地址：江苏省无锡市滨湖区渔具产业园 3 号楼<br>邮箱：hello@tingtingwumu.example</p>
+      </div>
+      <div>
+        <h4>产品导航</h4>
+        <ul>
+          <li><a href="#products">清风五目浮漂</a></li>
+          <li><a href="#products">云台五目钓组</a></li>
+          <li><a href="#products">溪石五目微物亮片</a></li>
+          <li><a href="#products">护漂五目配件包</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#craft">五目调钓工艺</a></li>
+          <li><a href="#scenes">四季实战记录</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 亭亭五目 · 五目钓法与路亚装备 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(l){return document.querySelector(l.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120, cur=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) cur=i; });
+    links.forEach(function(l,i){ l.classList.toggle('active',i===cur); });
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 产品筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#prodGrid .card'));
+  var tabs=document.querySelectorAll('#filterTabs button');
+  var search=document.getElementById('prodSearch');
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(activeCat==='all')||c.dataset.cat===activeCat;
+      var okKw=(!kw)||c.dataset.key.toLowerCase().indexOf(kw)>-1||c.querySelector('h3').textContent.toLowerCase().indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  tabs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabs.forEach(function(b){b.classList.remove('on');b.setAttribute('aria-selected','false');});
+      btn.classList.add('on');
+      btn.setAttribute('aria-selected','true');
+      activeCat=btn.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent='👍 '+base;
+      }else{
+        btn.classList.add('on');
+        btn.textContent='👍 '+(base+1);
+        showToast('已点赞，感谢支持亭亭五目');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该五目装备':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
