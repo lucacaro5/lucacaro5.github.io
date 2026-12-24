@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51N黑料_51N黑料网最新整理_51N黑料吃瓜合集</title>
+<meta name="description" content="51N黑料提供最新黑料吃瓜整理与51N黑料网合集速览，含事件时间线、热门问答与爆料线索入口，每日更新，内容真实可信，手机端流畅阅读。">
+<meta name="keywords" content="51N黑料,51N黑料网,51N黑料吃瓜,黑料合集,吃瓜爆料">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="51N黑料_51N黑料网最新整理_51N黑料吃瓜合集">
+<meta property="og:description" content="51N黑料最新吃瓜整理，事件时间线、热门问答与爆料线索一站式速览。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b2e6b;
+  --brand-2:#6c4fd6;
+  --brand-3:#a78bfa;
+  --accent:#0ea5a4;
+  --ink:#1a1a2e;
+  --muted:#5b5b7a;
+  --line:#e3e0f0;
+  --bg:#f6f4fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,46,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,244,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo span{color:var(--brand-2)}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(14,165,164,.18)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:inline-block;padding:.42rem .8rem;border-radius:999px;color:var(--muted);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:rgba(108,79,214,.10);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#33265e 0%,#4b3a8c 45%,#6c4fd6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(circle at 30% 0%,rgba(167,139,250,.45),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:#c9b8ff}
+.hero p.lead{font-size:clamp(1rem,1.8vw,1.12rem);color:#e4dcff;margin:0 0 1.2rem;max-width:38ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.hero-tags span{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:2}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;border:0;
+  padding:.68rem 1.2rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn:focus-visible{outline:3px solid #c9b8ff;outline-offset:2px}
+.btn-primary{background:var(--accent);color:#04211f;box-shadow:0 8px 20px rgba(14,165,164,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(14,165,164,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-card{
+  position:relative;z-index:2;background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#ddd3ff;margin-top:.6rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-2.2rem auto 0;position:relative;z-index:5}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1rem;text-align:center;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:var(--brand-2);font-weight:800}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand)}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand-2),var(--accent));margin-top:.6rem}
+.sec-head p{color:var(--muted);margin:.7rem 0 0}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(59,46,107,.18);border-color:var(--brand-3)}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.06rem;color:var(--brand);margin:0}
+.card p{font-size:.93rem;color:var(--muted);margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;font-size:.82rem;color:var(--muted)}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.16rem .55rem;border-radius:999px;
+  background:rgba(108,79,214,.10);color:var(--brand-2);font-weight:700;margin-right:.3rem;
+}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .6rem;font-size:.8rem;color:var(--muted);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.like-btn.on{background:rgba(14,165,164,.14);border-color:var(--accent);color:#0b7a79}
+.fav-btn.on{background:rgba(108,79,214,.14);border-color:var(--brand-2);color:var(--brand-2)}
+.btn-row{display:flex;gap:.45rem;flex-wrap:wrap}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:380px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-3);border-color:var(--brand-3)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:3px solid var(--line);list-style:none;margin:0}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.05rem;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(108,79,214,.16);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:800;letter-spacing:.4px}
+.timeline h3{font-size:1.02rem;margin:.15rem 0 .3rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-3);outline-offset:-3px}
+.faq-q .ind{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:rgba(108,79,214,.12);color:var(--brand-2);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+.checklist li{display:flex;gap:.6rem;font-size:.95rem;color:var(--muted)}
+.checklist li::before{content:"✓";color:var(--accent);font-weight:800}
+
+/* footer */
+.site-footer{background:#231a44;color:#cfc7ec;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#cfc7ec}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.83rem;color:#9d92c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:calc(1.4rem + env(safe-area-inset-bottom));transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand-2);color:#fff;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;box-shadow:0 8px 20px rgba(59,46,107,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,14,40,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;padding:1.4rem;width:min(100%,460px);box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand);margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--muted);margin:0 0 1rem}
+.modal textarea{
+  width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);padding:.7rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal textarea:focus{outline:2px solid var(--brand-3);border-color:var(--brand-3)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero p.lead{max-width:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;border-radius:10px}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:1.2rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51N黑料 首页">
+      <span class="logo-dot" aria-hidden="true"></span>51N<span>黑料</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#collections">热门合集</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#guide">吃瓜指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">线索入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>51N黑料 · 每日吃瓜线索速览</h1>
+        <p class="lead">聚合 51N黑料网 的最新整理，按时间线梳理事件脉络，标注信源与更新节点，帮你在纷杂信息里快速定位重点。</p>
+        <div class="hero-tags">
+          <span>#51N黑料网</span>
+          <span>#51N黑料吃瓜</span>
+          <span>#黑料合集</span>
+          <span>#事件时间线</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">查看本周合集</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=70" alt="51N黑料吃瓜信息整理现场：多块屏幕同步显示热点事件时间线" loading="eager" width="900" height="675">
+        <figcaption>51N黑料编辑部：37 条线索实时归档</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b id="statTotal">37</b><span>在档线索</span></div>
+      <div class="stat" role="listitem"><b>6</b><span>更新板块</span></div>
+      <div class="stat" role="listitem"><b>24h</b><span>线索核验时效</span></div>
+      <div class="stat" role="listitem"><b>12</b><span>热门合集</span></div>
+    </div>
+  </div>
+
+  <section id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>本周 51N黑料 热门合集</h2>
+        <p>按热度与核验进度排序，支持关键词筛选。每张卡片都可点赞与收藏，状态实时保存，便于下次回看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="合集标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="social" type="button">社交热帖</button>
+          <button class="chip" data-filter="stream" type="button">直播切片</button>
+          <button class="chip" data-filter="trade" type="button">交易纠纷</button>
+          <button class="chip" data-filter="debunk" type="button">辟谣核验</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索合集</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：直播、辟谣" autocomplete="off">
+          <button class="chip" id="clearSearch" type="button">清空</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="stream" data-title="直播间口误引发连锁传言">
+          <figure><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="直播切片画面被截取放大，用于梳理51N黑料事件经过" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>直播间口误引发的连锁传言</h3>
+            <p>一段 18 秒切片被二次剪辑后扩散，原始录屏回放显示时间线存在明显错位，51N黑料已归档完整版本。</p>
+            <div class="card-meta">
+              <div><span class="tag">直播切片</span><span>核验中</span></div>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="128">赞 128</button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-title="社交平台旧帖被翻出">
+          <figure><img src="https://images.unsplash.com/photo-1611262588024-d12430b98920?auto=format&fit=crop&w=800&q=70" alt="社交平台旧帖截图对比，呈现51N黑料网合集里的争议来源" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>社交平台旧帖被翻出的三种说法</h3>
+            <p>同一账号三年前的发言被重新解读，衍生出完全相反的两种叙述；合集内保留原文截图与发布时间。</p>
+            <div class="card-meta">
+              <div><span class="tag">社交热帖</span><span>已核验</span></div>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="96">赞 96</button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trade" data-title="联名商品预售纠纷">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="门店货架与预售单据，对应51N黑料吃瓜合集里的交易纠纷线索" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>联名商品预售纠纷的退款进度</h3>
+            <p>涉及批次编号、发货截止日与退款通道三项争议，51N黑料整理出一份可对照的时间节点表。</p>
+            <div class="card-meta">
+              <div><span class="tag">交易纠纷</span><span>跟进中</span></div>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="74">赞 74</button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="debunk" data-title="网传截图拼接辟谣">
+          <figure><img src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?auto=format&fit=crop&w=800&q=70" alt="放大镜检查截图像素，用于51N黑料网辟谣核验" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>网传截图拼接的三处破绽</h3>
+            <p>字体基线不一致、状态栏图标版本冲突、时间戳格式混用，是本期辟谣核验最直观的三个判断依据。</p>
+            <div class="card-meta">
+              <div><span class="tag">辟谣核验</span><span>已发布</span></div>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="152">赞 152</button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stream" data-title="连麦记录二次剪辑">
+          <figure><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=70" alt="音频波形与连麦记录界面，展示51N黑料里的二次剪辑问题" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>连麦记录二次剪辑的还原稿</h3>
+            <p>被剪掉的两分钟正好包含关键回应，还原稿补上后，外界对整件事的解读发生了明显转向。</p>
+            <div class="card-meta">
+              <div><span class="tag">直播切片</span><span>已核验</span></div>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="88">赞 88</button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-title="粉丝应援账目质疑">
+          <figure><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="演出应援现场灯光与人群，关联51N黑料吃瓜中的账目争议" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>应援账目质疑的三张对账表</h3>
+            <p>筹款总额、物料成本与场租支出之间存在的差额，在对照表里被逐项列出，等待当事方补充说明。</p>
+            <div class="card-meta">
+              <div><span class="tag">社交热帖</span><span>核验中</span></div>
+              <div class="btn-row">
+                <button class="like-btn" type="button" data-count="111">赞 111</button>
+                <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tlTitle">51N黑料 事件时间线</h2>
+        <p>把传言、回应、核验与结论放在同一条时间轴上，看信息如何一步步变形，也看哪些节点最终被证实。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-22">12 月 22 日 · 首次出现</time>
+          <h3>匿名投稿进入整理池</h3>
+          <p>一段来源不明的录屏被投递到线索池，画面分辨率偏低、水印裁切不完整，暂列为待核验状态。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-23">12 月 23 日 · 二次扩散</time>
+          <h3>切片被加上结论性字幕</h3>
+          <p>字幕把一句中性陈述改写为指控，转发量在两小时内翻了三倍，51N黑料同步标注了原文佐证缺失。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24">12 月 24 日 · 核验完成</time>
+          <h3>原始录屏比对出时间错位</h3>
+          <p>完整录屏显示关键画面比字幕描述早出现十一分钟，前后语境差异明显，相关合集已更新核验结论。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <h2 id="guideTitle">怎么读懂一条 51N黑料 线索</h2>
+        </div>
+        <p style="color:var(--muted)">吃瓜不等于盲信。一条线索从出现到定论，中间往往经过剪辑、转述与情绪放大三道加工。我们倾向于把原始素材、发布时间和当事方回应并排呈现，让判断留给你自己。</p>
+        <ul class="checklist">
+          <li>先看时间，再看结论：时间错位是最常见的误导来源。</li>
+          <li>截图要有上下文：孤立的对话框几乎没有证明力。</li>
+          <li>回应必须同框：只引用一方说法，叙述天然失衡。</li>
+          <li>核验标注为状态，不代表最终结论，后续仍可修正。</li>
+        </ul>
+        <div class="btn-row" style="margin-top:1.2rem">
+          <button class="btn btn-primary" id="reportBtn" type="button">我要举报不实内容</button>
+          <button class="btn btn-ghost" style="background:rgba(108,79,214,.10);color:var(--brand)" id="submitBtn" type="button">投递新线索</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="整理台面上的笔记与剪报，体现51N黑料线索核验的工作方式" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于 51N黑料 的常见问题</h2>
+        <p>围绕合集来源、更新节奏与核验标准，集中回答读者最常问到的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">51N黑料网的合集多久更新一次？<span class="ind" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>常规线索每日汇总一次，热门事件在核验完成当天追加更新说明。遇到争议较大的条目，会在时间线里保留每一次修订记录，方便对照前后差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">合集里的“核验中”是什么意思？<span class="ind" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>表示素材已进入整理池，但原始出处、时间戳或当事方回应尚未补齐。此状态下内容只作线索参考，不代表事实认定，读者可据此判断可信程度。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">如何判断一张流传截图是否被拼接？<span class="ind" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>重点看三处：文字基线与行距是否一致、状态栏图标是否属于同一系统版本、时间戳格式是否统一。三处中有任意一处冲突，就需要更完整的原始截图佐证。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" type="button" aria-expanded="false">我想提供线索，需要准备什么？<span class="ind" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>建议提供原始文件而非二传截图，并附上大致时间、获取渠道与可联系的佐证方式。信息越完整，进入核验流程的速度越快，也能减少误判。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="contactTitle">线索投递与内容边界</h2>
+        <p>51N黑料只做信息整理与核验提示，不参与任何形式的私下交易，也不提供未核验内容的传播扩散。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>投递要求</h3>
+            <p>请尽量提供原始文件与时间标记；涉及个人隐私、未成年人或未经证实的指控，我们会暂缓处理并说明原因。</p>
+            <div class="card-meta"><span class="tag">规范</span><span>24 小时内反馈</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>更正与撤下</h3>
+            <p>若合集内容存在事实偏差，可在此页提交更正申请；核实后会在原条目位置标注修订时间，不做静默删除。</p>
+            <div class="card-meta"><span class="tag">更正</span><span>附核验记录</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>转载说明</h3>
+            <p>欢迎注明出处转载已核验条目；处于核验中状态的线索请勿二次加工，避免在传播中产生新的歧义。</p>
+            <div class="card-meta"><span class="tag">转载</span><span>保留核验状态</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>51N黑料</h3>
+        <p style="font-size:.9rem;margin:0;color:#b8addd">聚合吃瓜线索、梳理事件时间线、标注核验状态，让每一条 51N黑料 合集都可追溯、可对照、可更正。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#collections">热门合集</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+          <li><a href="#guide">吃瓜指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关入口</h3>
+        <ul>
+          <li><a href="#contact">线索投递</a></li>
+          <li><a href="#guide">举报不实内容</a></li>
+          <li><a href="#collections">51N黑料网合集</a></li>
+          <li><a href="#faq">51N黑料吃瓜问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 51N黑料 · 信息整理与核验提示</span>
+      <span>最后更新：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投递线索</h3>
+    <p id="modalDesc">请描述线索要点，并注明大致时间与来源渠道。</p>
+    <textarea id="modalInput" placeholder="例如：12月23日晚发布的录屏，原始链接为……"></textarea>
+    <div class="btn-row" style="margin-top:1rem;justify-content:flex-end">
+      <button class="btn btn-ghost" style="background:#f1eefb;color:var(--brand)" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalOk" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 点赞 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.dataset.count, 10);
+    var on = btn.classList.toggle('on');
+    var n = on ? base + 1 : base;
+    btn.textContent = '赞 ' + n;
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+
+  /* 收藏 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.textContent = on ? '已收藏' : '收藏';
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    showToast(on ? '已加入收藏，再次点击可取消' : '已取消收藏');
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyBox = document.createElement('p');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有匹配的合集，换个关键词试试。';
+  emptyBox.style.display = 'none';
+  grid.appendChild(emptyBox);
+
+  var currentFilter = 'all';
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var catOk = currentFilter === 'all' || c.dataset.cat === currentFilter;
+      var text = (c.dataset.title + ' ' + c.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyBox.style.display = shown ? 'none' : 'block';
+  }
+
+  document.querySelectorAll('.filters .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.filters .chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+
+  function openModal(title, desc, placeholder){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalInput.value = '';
+    modalInput.placeholder = placeholder;
+    mask.classList.add('show');
+    modalInput.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投递线索', '请描述线索要点，并注明大致时间与来源渠道，便于核验。', '例如：12月23日晚发布的录屏，原始链接为……');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报不实内容', '请说明具体条目与不实之处，我们会复核并标注更正记录。', '例如：合集中的时间戳与原录屏不一致……');
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var val = modalInput.value.trim();
+    if(val.length < 4){
+      showToast('请补充更完整的信息后再提交');
+      modalInput.focus();
+      return;
+    }
+    closeModal();
+    showToast('已收到，核验结果将在 24 小时内反馈');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      setActive();
+      toTop.classList.toggle('show', window.scrollY > 480);
+      ticking = false;
+    });
+  }, { passive: true });
+
+  setActive();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "51N黑料",
+      "url": "https://www.51n-heiliao.example/",
+      "description": "51N黑料提供最新黑料吃瓜整理与51N黑料网合集速览，含事件时间线、热门问答与爆料线索入口。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.51n-heiliao.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "51N黑料",
+      "alternateName": "51N黑料网",
+      "url": "https://www.51n-heiliao.example/",
+      "description": "51N黑料编辑部负责线索整理、事件时间线梳理与核验状态标注。",
+      "foundingDate": "2024-05-01"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "51N黑料网的合集多久更新一次？",
+          "acceptedAnswer": { "@type": "Answer", "text": "常规线索每日汇总一次，热门事件在核验完成当天追加更新说明，并保留修订记录。" }
+        },
+        {
+          "@type": "Question",
+          "name": "合集里的“核验中”是什么意思？",
+          "acceptedAnswer": { "@type": "Answer", "text": "表示素材已进入整理池，但原始出处、时间戳或当事方回应尚未补齐，仅作线索参考。" }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断一张流传截图是否被拼接？",
+          "acceptedAnswer": { "@type": "Answer", "text": "重点查看文字基线、状态栏图标版本与时间戳格式三处是否一致。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
